@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+a {
+  @apply text-sand-700 underline decoration-sand-400/60 underline-offset-4 transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-sand-900 decoration-sand-600;
+}
+
+::selection {
+  @apply bg-sand-300 text-sand-900;
+}
+
+body {
+  @apply min-h-screen;
+}
